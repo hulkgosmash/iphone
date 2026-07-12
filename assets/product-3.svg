@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<rect width="900" height="900" fill="white"/>
+<rect x="190" y="80" width="520" height="740" rx="70" fill="#eee" stroke="#bbb" stroke-width="8"/>
+<circle cx="300" cy="205" r="58" fill="#222"/>
+<circle cx="445" cy="205" r="58" fill="#222"/>
+<circle cx="300" cy="350" r="58" fill="#222"/>
+<text x="450" y="570" text-anchor="middle" font-family="Arial" font-size="35" font-weight="bold">ADD AUTHORISED</text>
+<text x="450" y="620" text-anchor="middle" font-family="Arial" font-size="35" font-weight="bold">PRODUCT PHOTO</text>
+</svg>
